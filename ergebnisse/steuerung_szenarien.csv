@@ -1,0 +1,5 @@
+szenario,faktor,wochen_bis_warnung,wochen_bis_ruecknahme,ersparnis_eur_jahr_danach,verlust_ohne_regel,verlust_mit_regel
+wie gemessen,1.0,57,,62984.49106382979,0.0,0.0
+Tal halb so tief,0.5,5,,31535.809361702126,0.0,0.0
+Tal verschwindet,0.0,3,14.0,87.12765957446808,630.0,157.5
+Tal kehrt sich um,-0.5,2,6.0,-31361.55404255319,56692.04,2893.04

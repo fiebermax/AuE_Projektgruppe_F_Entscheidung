@@ -1,0 +1,8 @@
+fehlerart,folge,B,A,E,beleg_A,massnahme,RPZ
+Team lehnt Samstagmorgen ab (Freitagnacht),"Krankmeldungen, Fluktuation",5,5,3,"Daten: Freitag 14,6 % Verlustnächte, Team arbeitet Samstag",Betriebsrat früh einbinden; Freitag ggf. 22 Uhr lassen,75
+Reinigung 3–5 Uhr nicht rechtzeitig fertig,Produktionsstart 06 Uhr verzögert,8,3,3,Team: 1 h Puffer bis 06 Uhr,Laufzeiten im Pilot messen; Start 2 Uhr als Rückfallebene,72
+Hygieneergebnis nachts schlechter,"Freigabe verweigert, Produkt gesperrt",10,2,3,"Team: gleiches Verfahren, nur andere Uhrzeit",ATP-/Abklatschproben jede Pilotwoche,60
+Vertrag: Festpreis künftig auch nachts,Ersparnis entfällt,7,2,2,Partner: heute 100 % Day-Ahead nachts,Vertragsprüfung bei jeder Verlängerung,28
+Nachttal flacher oder umgekehrt,Ersparnis sinkt oder wird negativ,6,2,2,Daten: kein belegter Trend (Schritt 10),Wochenbericht mit Warn- und Rücknahmeschwelle (Schritt 11),24
+Datenabruf SMARD fällt aus,Kennzahl fehlt eine Woche,3,3,1,Team,Skript bricht mit Meldung ab; Woche nachholen,9
+Zeitumstellung bringt Plan durcheinander,Reinigung zur falschen Stunde,4,1,2,Daten: 3 Uhr existiert in jeder Nacht (Test),fester Start 3 Uhr ist umstellungssicher,8

@@ -1,0 +1,107 @@
+# Alle Annahmen an einer Stelle. Jede Änderung mit Begründung im Commit und im Projekttagebuch.
+seed: 42
+
+zeitraeume:                     # lokale Kalenderdaten (Europe/Berlin), Nacht = Abend des Datums bis 06 Uhr Folgetag
+  daten_von: "2022-01-01"
+  daten_bis: "2026-10-31"       # letzter vollständiger Tag im Rohdatenstand (SMARD-Abruf 07.11.2026)
+  stresstest: ["2022-01-01", "2022-12-31"]   # Energiekrise: nie zum Kalibrieren, nur als Extremzustand
+  training:   ["2023-01-01", "2024-12-31"]   # Regimegrenzen, feste Uhrzeit, Wahrscheinlichkeiten
+  test:       ["2025-01-01", "2026-10-31"]   # Holdout: anderer Zeitraum als Training (K6)
+
+markt:
+  quelle: "Bundesnetzagentur | SMARD.de, Day-Ahead DE-LU, Filter 4169, stündlich, CC BY 4.0"
+  preis_min: -500               # SDAC-Preisgrenzen (harmonisiertes Min/Max)
+  preis_max: 5000
+
+reinigung:                      # Praxispartner (Interview 09./10.11.2026; Vertrag und Hygienepuffer im Telefonat 11.12.2026 bestätigt)
+  leistung_mw: 4.0
+  dauer_h: 2
+  fenster_start_h: 22           # Nebenzeit 22–06 Uhr, Produktion 06–22 Uhr
+  fenster_ende_h: 6
+  status_quo_start_h: 22        # a0: heute 22–24 Uhr
+  spot_anteil_nacht: 1.0        # Festpreis nur für Produktion 06–22 Uhr; nachts 100 % Day-Ahead (Partner, Auskunft an Max)
+  spot_anteil_vertragsfall: 0.3 # zweiter Vertragsfall als Umweltzustand (Schritt 5): nur 30 % der Reinigung am Spot,
+                                #   70 % im Festpreisband (offene Frage aus dem Analyseprojekt; der Entscheider hat am
+                                #   11.12.2026 100 % bestätigt, der Fall wird trotzdem durchgerechnet)
+
+zustaende:
+  merkmal: "nachtspreizung"     # Ø je Woche: Preis(22–24 Uhr) − günstigster 2-h-Block der Nacht, €/MWh
+  grenzen_aus: "training"       # Terzile des Trainings
+
+personal:                       # Personalkosten der Reinigung (nur Unterschiede zwischen Aktionen zählen)
+  personen: 3                   # Teamannahme A6, Spanne 2–4
+  stundensatz_eur: 35.0         # Teamannahme A7 (Verrechnungssatz Zeitarbeit), Spanne 30–45; Anker: IG Metall Leiharbeit
+                                # Entgelttabelle ab 09/2026 EG 3–EG 5 = 17,11–20,27 €/h Bruttolohn (ohne Arbeitgeber- und Verleiheranteil)
+  zuschlag_nacht: 0.25          # Praxispartner, Spanne 0,25–0,30; Nacht = 22–06 Uhr
+  zuschlag_wochenende: 0.50     # Samstag und Sonntag, Praxispartner, Spanne 0,30–0,50
+  zuschlag_feiertag: 1.00       # Praxispartner
+  zuschlag_regel: "hoechster"   # es gilt nur der höchste Zuschlag je Stunde (Kalendertag der Stunde)
+  mariae_himmelfahrt: false     # nur in überwiegend katholischen Gemeinden Feiertag
+
+aktionen:
+  a1_fest_start_h: null         # null = aus dem Training bestimmen (günstigster mittlerer Block 2023–24)
+  a2_fenster_wochen: 16         # Wochenplanung: letzte n gleiche Wochentage, bekannt am Freitag 08:00; Sensitivität 4/8/26
+  a3_bereitschaft_anteil: 0.125 # Tagesplanung braucht Rufbereitschaft 22–06 Uhr: 12,5 % des Stundensatzes je Stunde
+                                # (Analogie § 8 Abs. 3 TVöD, stundenweise Rufbereitschaft), Spanne 0–0,25
+  a3_bereitschaft_stunden: 8
+
+regeln:                         # Parameter wie im Skript 310 Teil E (Folien 78, 83, 85); Kipppunkte werden berechnet
+  hurwicz_lambda: 0.5
+  hodges_lehmann_beta: 0.5
+  mu_sigma_k: 0.5
+
+steuerung:                      # Schritt 11/12: Kennzahl und Schwellen nach der Einführung (am Datensatz getestet)
+  fenster_wochen: 8             # gleitendes Mittel; Wochen sind autokorreliert (ρ ≈ 0,5), eine Woche allein streut zu stark
+  warn_quantil: 0.05            # Warnschwelle = 5-%-Quantil der gleitenden Mittel im Training
+  ruecknahme_eur_woche: 0       # darunter kostet die Verlegung Geld
+  wechsel_schwelle_eur_jahr: 2000   # Nachsteuern nur bei klarem Vorteil einer anderen Stunde
+  einfuehrung: "2027-01-04"     # geplanter Start (Montag); Wochenbericht summiert ab hier
+  bericht_einrichtung_h: 8      # Teamannahme: einmalig Zeitplan + Ablage einrichten
+  bericht_lesen_min_woche: 5    # Teamannahme: Energieeinkauf liest den Bericht
+  manuell_h_woche: 1.0          # Teamannahme: dieselbe Kennzahl jede Woche von Hand aus SMARD rechnen
+  satz_angestellte_eur_h: [50, 80]   # Teamannahme Spanne interner Verrechnungssatz Angestellte
+
+umstellung:                     # Schritt 13: Aufwand der Einführung (Teamannahmen mit Spanne; Kipppunkte werden berechnet)
+  satz_angestellte_eur_h: [50, 80]   # wie steuerung; Anker: Arbeitskosten je geleistete Stunde Verarbeitendes Gewerbe
+                                     #   2025 = 49,5 € (Destatis, Pressemitteilung Nr. 148 vom 29.04.2026), Satz mit Gemeinkosten darüber
+  betriebsrat_h: [16, 40]       # Teamannahme (R4): Betriebsvereinbarung Nachtarbeit 3–5 Uhr, Freitag → Samstagmorgen;
+                                #   Betriebsratszeit ist bezahlte Arbeitszeit (§ 37 Abs. 2 BetrVG), daher Stunden × Satz
+  schichtplan_h: [8, 16]        # Schichtplan und Unterweisung
+  hygiene_validierung_eur: [2000, 8000]   # Abklatsch-/ATP-Proben und Freigabe der neuen Reinigungszeit; Anker (R4):
+                                #   Laborpreis 15,75 CHF je Abklatsch (ISO 18593), Probenahme 130 CHF/h, Hygienekontrolle
+                                #   160 CHF/h (Labor Veritas, Leistungskatalog 04.2 vom 06.07.2026); Zahl der Proben je Pilotwoche
+                                #   legt die Qualitätssicherung des Partners fest (offen), daher Spanne 2.000–8.000 €
+  a2_planung_h_woche: [0.5, 1.0]          # Wochenplanung: jede Woche neue Startzeiten festlegen und mitteilen
+  horizont_jahre: 3
+
+pilot:                          # Schritt 13: Pilot als zweistufige Entscheidung (Skript 310, mehrstufig)
+  wochen: 8                     # Pilotdauer; der Pilot läuft schon mit 3 Uhr und spart dabei
+  p_problem: 0.15               # Teamannahme: Wahrscheinlichkeit, dass 3–5 Uhr betrieblich nicht trägt, Spanne 0,05–0,30
+  rueckbau_eur: 15000           # Teamannahme: ungeplante Rücknahme nach voller Einführung (Vereinbarung, Neuplanung,
+                                #   ein verspäteter Produktionsstart), Spanne 5.000–30.000
+  entdeckung_wochen: 8          # ohne Pilot fällt ein Problem nach so vielen Wochen auf
+  pilot_mehraufwand_eur: 2000   # Teamannahme: Begleitung und Auswertung des Piloten, Spanne 1.000–4.000
+
+ziele:                          # Schritt 14: mehrere Ziele (Skript 310 Teil D/F)
+  mindestpuffer_h: 1            # Hygiene: Reinigung endet spätestens 1 h vor Produktionsstart 06 Uhr (vom Praxispartner bestätigt, 11.12.2026)
+  a2_planung_h_jahr: 39         # Mitte aus umstellung.a2_planung_h_woche (0,5–1 h) × 52
+  a3_planung_h_jahr: 91         # Teamannahme: 15 Min. täglich nach der Auktion prüfen und mitteilen
+  # AHP-Paarvergleich (Saaty 1–9), Reihenfolge der Kriterien wie unten; Teamvorschlag (ein Konsensurteil je Paar).
+  # Hygiene-Puffer ist Mindestanforderung (mindestpuffer_h) und wird NICHT zusätzlich gewichtet: Er hinge an derselben
+  # Startzeit wie die Nachtbelastung und zählte sonst doppelt (Korrektur 12.12.2026, Projekttagebuch).
+  kriterien: ["Ersparnis", "Nachtbelastung", "Planbarkeit", "Planungsaufwand"]
+  ahp:
+    - [1,   3,   3,   5]
+    - [0.3333333333, 1, 1, 3]
+    - [0.3333333333, 1, 1, 3]
+    - [0.2, 0.3333333333, 0.3333333333, 1]
+  scoring_gewichte: [0.5333333333, 0.2, 0.1333333333, 0.1333333333]   # einfaches Scoring: frühere direkte Gewichte 40/15/10/10 ohne Puffer, auf Summe 1 hochgerechnet
+  # Sensitivität: frühere Fassung mit Hygiene-Puffer als fünftem, gewichtetem Kriterium (nur zum Vergleich)
+  kriterien_mit_puffer: ["Ersparnis", "Hygiene-Puffer", "Nachtbelastung", "Planbarkeit", "Planungsaufwand"]
+  ahp_mit_puffer:
+    - [1,   2,   3,   3,   5]
+    - [0.5, 1,   2,   2,   4]
+    - [0.3333333333, 0.5, 1, 1, 3]
+    - [0.3333333333, 0.5, 1, 1, 3]
+    - [0.2, 0.25, 0.3333333333, 0.3333333333, 1]
+  tiefnacht_zulage_eur_h: 10    # Diskussionsvorschlag: Ausgleich je Person und Stunde 0–5 Uhr aus der Ersparnis
