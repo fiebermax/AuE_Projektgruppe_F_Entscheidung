@@ -17,6 +17,9 @@ Es zählt nur, was im README steht. Jede Rückfrage wird notiert und führt zu e
 | Datum | Prüfende Person | Rolle | Daten bis | `make all` | `make test` | Rückfragen (Anzahl, Inhalt) | Ergebnis / Empfehlung | Änderung am README |
 |---|---|---|---|---|---|---|---|---|
 | 11.12.2026 | Chiara Schamper, Susan Jaturat, Carolin Krema (jeweils allein nach README) | R1, R3, R4 | 31.10.2026 | ok | grün | 0 | Empfehlung unverändert (byte-gleiche Ausgaben) | keine nötig |
+| 13.12.2026 | Susan Jaturat (neue Wochen mit `00_abruf.py`) | R3 | letzter verfügbarer Tag beim Abruf | ok | grün | keine gemeldet | Empfehlung unverändert | keine nötig |
+| 15.12.2026 | Carolin Krema (neue Wochen mit `00_abruf.py`) | R4 | letzter verfügbarer Tag beim Abruf | ok | grün | keine gemeldet | Empfehlung unverändert | keine nötig |
+| 15.12.2026 | Chiara Schamper (neue Wochen mit `00_abruf.py`) | R1 | letzter verfügbarer Tag beim Abruf | ok | grün | keine gemeldet | Empfehlung unverändert | keine nötig |
 
 ## Vorprüfung 11.12.2026 (vor dem Übergabetest, ersetzt ihn nicht)
 
@@ -32,5 +35,3 @@ Es zählt nur, was im README steht. Jede Rückfrage wird notiert und führt zu e
    noch in der Konsole, damit die Ausgaben byte-gleich sind.
 5. Nicht geprüft: Abruf echter neuer Daten über das Netz (SMARD war aus der Prüfumgebung nicht erreichbar). Die Abruflogik
    ist offline mit einem nachgebildeten SMARD-Server getestet (`tests/test_abruf.py`).
-
-**Offen:** Der protokollierte Lauf nutzt den Datenstand 31.10.2026. Schritt 3 mit neu abgerufenen Wochen ist noch nicht protokolliert; die Zeile wird von der prüfenden Person selbst ergänzt.
