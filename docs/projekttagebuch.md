@@ -22,6 +22,7 @@
 | 11.12.2026, 23:17–23:36 | Anhang mit Belegmatrix je Person, Bericht, Schlussprüfung | alle |
 | 12.12.2026, 12:10 | Korrekturen nach zwei externen Prüfberichten | R2, R3, R4 |
 | 12.12.2026, 12:27–13:09 | Erklärfolien, Bericht als wissenschaftliche Arbeit, Schlussprüfung | alle |
+| 16.12.2026 | Sensitivität der Wahl (Schritt 17) und Prüfung der Wochendifferenzen (Schritt 18), Erklärfolie A22b | R3 |
 
 ## Teamarbeit: Übergaben, gegenseitige Prüfung, Zielkonflikte
 
@@ -55,6 +56,10 @@
 | 11.12.2026 | Team | Schwellen: Warnung = 5-%-Quantil der gleitenden 8-Wochen-Mittel im Training, Rücknahme < 0 €, Nachsteuern ab 2.000 €/a | Schwellen aus Daten statt gesetzt; rückwirkend 0 Fehlrücknahmen | ergebnisse/steuerung.md |
 | 11.12.2026 | Team | Empfehlung a1 (3 Uhr) statt a2; Einführung über 8-Wochen-Pilot | a2 im Test +483 €/a (nicht gesichert), Planungsaufwand 1,3–4,2 T€/a; Pilot: Erwartungswert fast gleich, schlechtester Fall 1,7 statt −13,1 T€ | ergebnisse/wirtschaftlichkeit.md |
 | 11.12.2026 | Max (R2) für das Team | Hygiene-Puffer: Reinigung endet mindestens 1 h vor Produktionsstart 06 Uhr | Auskunft Praxispartner, an Max am 11.12.2026; damit ist 3 Uhr (Ende 5 Uhr) zulässig, die 2-h-Variante (2 Uhr) entfällt | params.yaml (ziele.mindestpuffer_h), ergebnisse/ziele.md B |
+| 16.12.2026 | Susan (R3) | Kühnels Rückmeldung zum Analyseprojekt umgesetzt: Wochendifferenzen vor dem Test geprüft (K3), Blocklänge begründet (K6), Datenauswahl als Sensitivität (K2) | Bewertung Analyse: K2, K3, K6 jeweils Stufe 4 mit diesen Hinweisen | src/17_sensitivitaet.py, src/18_wochendifferenzen.py, ergebnisse/sensitivitaet.md, ergebnisse/wochendifferenzen.md |
+| 16.12.2026 | Susan (R3) | Blocklänge 4 bleibt | Autokorrelation der Ersparnis signifikant bis Lag 6, Faustregel n^(1/3) = 5,8; Intervall bei 4, 6 und 8 Wochen fast gleich, Aussage ändert sich nicht | ergebnisse/wochendifferenzen.md |
+| 16.12.2026 | Susan (R3) | Vorzeichen fest/wöchentlich als Trainingseffekt erklärt | Training +741 €/a für fest, Test −483 €/a; die Uhrzeit 3 Uhr wurde im Training gewählt. Abweichung zur Analyse (+35 €/Woche für fest) zusätzlich durch andere Definition der dynamischen Variante | ergebnisse/wochendifferenzen.md, ergebnisse/methode.md C |
+| 16.12.2026 | Susan (R3) | KI-Einsatz: Claude für Code der Schritte 17–18, Folientexte und Verantwortungsnachweis; alle Zahlen gegen die Ergebnisdateien geprüft, Tests in tests/test_abschnitt11.py | Kennzeichnungspflicht | tests/test_abschnitt11.py |
 | 11.12.2026 | Team | Hygiene-Puffer ≥ 1 h als Mindestanforderung, nicht als gewichtetes Kriterium; AHP-Matrix als Vorschlag | Eine Hygieneverletzung lässt sich nicht durch Ersparnis ausgleichen; Gewichte sind Wertung des Teams, darum Kipppunkt (39,8 %) mit ausgewiesen | ergebnisse/ziele.md |
 | 11.12.2026 | Team | Zustände = Preisregime nach Wochenspreizung, Grenzen = Terzile Training 2023–24; 2022 nur als Extremvergleich | Grenzen vor Blick auf Testdaten festgelegt; 2022 nicht löschen, sondern als Information nutzen | params.yaml, src/03_zustaende.py |
 | 12.12.2026 | Team, Paketverantwortung Caro (R4) | AHP mit vier Kriterien; Hygiene-Puffer nur noch Mindestanforderung, nicht zusätzlich gewichtet | Der Puffer zählte doppelt (Mindestanforderung und r = −0,85 mit der Nachtbelastung) und verengte den Abstand künstlich auf 0,9 Prozentpunkte; frühere Fassung bleibt als Sensitivität (Kipppunkt 39,8 % gegen 40,7 %) | ergebnisse/ziele.md C; Kipppunkt jetzt 29,5 % gegen 52,2 % |
