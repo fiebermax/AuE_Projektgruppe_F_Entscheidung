@@ -59,6 +59,7 @@ Datenquellen, Skalenniveau, Lücken: `docs/datenkatalog.md`. Übergabetest: `doc
 | 16 Rechenwege | `src/16_erklaerung.py` | Rechenwege zum Nachvollziehen (eine Nacht bis zur Matrixzelle, acht Regeln, EVPI, AHP), jede Zahl per Assertion an die Ergebnisdatei gebunden, `ergebnisse/erklaerung.md` |
 | 17 Sensitivität | `src/17_sensitivitaet.py` | Wie groß müsste ein Datenfehler sein, damit die Wahl kippt? Zellfehler, Kipppunkt Regime-Anteil 48 %, Matrix nur Training/nur Test, `ergebnisse/sensitivitaet.md` (R3) |
 | 18 Wochendifferenzen | `src/18_wochendifferenzen.py` | Wochendifferenzen vor dem Test: Verteilung, auffällige Wochen, Autokorrelation, Blocklänge 1–8 im Vergleich, `ergebnisse/wochendifferenzen.md` (R3) |
+| 19 Tal-Lage | `src/19_tallage.py` | Eigenes Merkmal Tal-Lage (Anteil der Nächte mit Tal um 3 Uhr) gegen die Preisregime, Training gegen Test; Schnittstelle Matrix → Zielsystem: AHP und Scoring mit 2.000 Bootstrap-Stichproben der Matrix, `ergebnisse/tallage.md` (R3) |
 
 Grafiken: `ergebnisse/grafiken/` (01–23 Analyse, 24–34 Folienfassungen mit großer Schrift, 35 Verteilung unter vier Aufbereitungen, 36 Schlussgrafik für den Bericht). Entscheidungen und Annahmen: `docs/projekttagebuch.md`.
 

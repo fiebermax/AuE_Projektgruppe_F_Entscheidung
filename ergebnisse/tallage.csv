@@ -1,0 +1,16 @@
+kennzahl,wert
+r2_test_regime,0.039566718250343746
+r2_test_tallage,0.14035163210313795
+r2_train_regime,0.043942292170119246
+r2_train_tallage,0.04682148404847952
+vorsprung_ci_unten,0.01788476041461681
+vorsprung_ci_oben,0.19033314764705284
+vorsprung_anteil_pos,0.992
+steigung_eur_woche,47.96427518427513
+r_vorwoche_tal,0.189109604365148
+r_vorwoche_d,0.065160159433267
+ahp_a1_anteil,1.0
+scoring_a1_anteil,1.0
+ahp_abstand_min,0.16036750309637593
+ahp_basis_a1,0.8001679963068764
+ahp_basis_zweiter,0.6345681197578125
