@@ -1,6 +1,6 @@
 """Schritt 16: Rechenwege zum Nachvollziehen (Erklärfolien im Anhang, Verteidigung K9).
 
-Paketverantwortung (Prüfung und Entscheidung): Abschnitt A R2 Max Fieber und R3, B und C R3, D R4 Carolin Krema. Erarbeitet in den gemeinsamen Teamsitzungen, siehe docs/projekttagebuch.md.
+Paketverantwortung (Prüfung und Entscheidung): Abschnitt A R2 Max Fieber und R3 Susan Jaturat, B und C R3 Susan Jaturat, D R4 Carolin Krema. Erarbeitet in den gemeinsamen Teamsitzungen, siehe docs/projekttagebuch.md.
 
 Rechnet nichts Neues, sondern zeigt Schritt für Schritt, wie die Ergebnisse aus den Dateien entstehen:
 A  Ergebnisfunktion: eine Nacht → eine Woche → eine Zelle der Matrix → Erwartungswert

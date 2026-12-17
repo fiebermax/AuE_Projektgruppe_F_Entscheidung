@@ -1,6 +1,6 @@
 """Schritt 19 (K3, K6, K9): Eigenes Merkmal „Tal-Lage“ und Prüfung der Schnittstelle Matrix → Zielsystem.
 
-Paketverantwortung (Prüfung und Entscheidung): R3. Ergänzt am 16.12.2026.
+Paketverantwortung (Prüfung und Entscheidung): R3 Susan Jaturat. Ergänzt am 16.12.2026.
 
 A. Merkmal Tal-Lage: Anteil der Nächte einer Woche, in denen 3 Uhr der günstigste Start ist (Aggregation
    Nacht → Woche). Fachlich: Fest 3 Uhr kann gegen die Wochenplanung nur verlieren, wenn das Nachttal woanders

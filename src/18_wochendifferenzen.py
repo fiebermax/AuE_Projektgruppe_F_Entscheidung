@@ -1,6 +1,6 @@
 """Schritt 18 (K3, K6): Wochendifferenzen vor dem Test prüfen – Verteilung, auffällige Wochen, Abhängigkeit.
 
-Paketverantwortung (Prüfung und Entscheidung): R3. Ergänzt am 16.12.2026 nach der Rückmeldung von
+Paketverantwortung (Prüfung und Entscheidung): R3 Susan Jaturat. Ergänzt am 16.12.2026 nach der Rückmeldung von
 Prof. Kühnel zum Analyseprojekt (K3: Wochendifferenzen vor dem Test prüfen; K6: Blocklänge begründen).
 
 Geprüft werden die Wochenwerte, auf denen Matrix (Schritt 5) und Bootstrap (Schritt 9) aufbauen:

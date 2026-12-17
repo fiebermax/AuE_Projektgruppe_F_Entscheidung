@@ -1,6 +1,6 @@
 """Schritt 15: Grafiken und Kennzahlen, die nur für die Kernfolien gebraucht werden.
 
-Paketverantwortung (Prüfung und Entscheidung): je Folie die vortragende Person: R1 Chiara Schamper (Folien 1–4, 14), R2 Max Fieber (5, 6, 13), R3 (7–9), R4 Carolin Krema (10–12). Erarbeitet in den gemeinsamen Teamsitzungen, siehe docs/projekttagebuch.md.
+Paketverantwortung (Prüfung und Entscheidung): je Folie die vortragende Person: R1 Chiara Schamper (Folien 1–4, 14), R2 Max Fieber (5, 6, 13), R3 Susan Jaturat (7–9), R4 Carolin Krema (10–12). Erarbeitet in den gemeinsamen Teamsitzungen, siehe docs/projekttagebuch.md.
 
 Jede Folienzahl, die nicht schon in einem anderen Ergebnis steht, wird hier aus den Daten berechnet und in
 ergebnisse/folien.md geschrieben (Kennzahlenregister der Folien). Folie für Folie ergänzt.

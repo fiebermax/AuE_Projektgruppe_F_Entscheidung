@@ -1,6 +1,6 @@
 """Schritt 6: Alle acht Entscheidungsregeln aus Skript 310 Teil E auf die Ergebnismatrix, Kipppunkte, Wert der Information.
 
-Paketverantwortung (Prüfung und Entscheidung): R3. Erarbeitet in den gemeinsamen Teamsitzungen, siehe docs/projekttagebuch.md.
+Paketverantwortung (Prüfung und Entscheidung): R3 Susan Jaturat. Erarbeitet in den gemeinsamen Teamsitzungen, siehe docs/projekttagebuch.md.
 
 Ungewissheit: Maximin, Maximax, Hurwicz (λ), Laplace, Savage-Niehans
 Risiko:       Bayes, Hodges-Lehmann (β), μ-σ (k), σ mit den Zustandswahrscheinlichkeiten gewichtet

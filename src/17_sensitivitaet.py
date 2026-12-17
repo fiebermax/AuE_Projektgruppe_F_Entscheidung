@@ -1,6 +1,6 @@
 """Schritt 17 (K2, K6): Wie groß müsste ein Datenfehler sein, damit die Wahl kippt?
 
-Paketverantwortung (Prüfung und Entscheidung): R3. Ergänzt am 16.12.2026 nach der Rückmeldung von
+Paketverantwortung (Prüfung und Entscheidung): R3 Susan Jaturat. Ergänzt am 16.12.2026 nach der Rückmeldung von
 Prof. Kühnel zum Analyseprojekt (Kriterium 2: zeigen, dass die Datenauswahl das Ergebnis nicht treibt).
 
 A. Robuste Entscheidungen: Verlegen gegen 22 Uhr (a1 − a0) und täglich gegen fest (a1 − a3).
