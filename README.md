@@ -69,7 +69,7 @@ Grafiken: `ergebnisse/grafiken/` (01–23 Analyse, 24–34 Folienfassungen mit g
 
 Das Team hat in gemeinsamen Sitzungen am 11.12.2026 und 12.12.2026 zusammengearbeitet. Wer welches Paket verantwortet, steht im Kopf jedes Skripts (`Paketverantwortung`) und in `docs/projekttagebuch.md`.
 
-**Versionsgeschichte:** Gearbeitet wurde an einem Gerät. Vor der Veröffentlichung haben wir den Verlauf zu einem Commit zusammengefasst; den Entstehungsweg mit Datum je Schritt dokumentiert das Projekttagebuch, die Verantwortung je Datei der Kopf jedes Skripts.
+**Versionsgeschichte:** Gearbeitet wurde an einem Gerät. Vor der Veröffentlichung haben wir den Verlauf zu einem Commit zusammengefasst; den Entstehungsweg mit Datum je Schritt dokumentiert das Projekttagebuch, die Verantwortung je Datei der Kopf jedes Skripts. Den ursprünglichen Verlauf mit Zeitstempel und Anzahl der Commits je Arbeitsschritt zeigt `docs/versionsgeschichte.md`.
 
 | Rolle | Person | Paket | Dateien |
 |---|---|---|---|
