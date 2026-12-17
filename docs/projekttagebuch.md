@@ -1,11 +1,14 @@
 # Projekttagebuch Team F – Entscheidungsprojekt
 
-**Arbeitsweise:** Das Team (Chiara Schamper R1, Max R2, Susan Jaturat R3, Carolin Krema R4) hat am 11.12. und 12.12.2026 in gemeinsamen Sitzungen in einem Raum gearbeitet. „Team“ heißt: alle vier waren beteiligt. Jedes Paket hat eine verantwortliche Person, die es prüft und erklärt. Wo sich nicht mehr feststellen lässt, wer eine Entscheidung im Team getroffen hat, steht „Team“ mit der Paketverantwortung.
+**Arbeitsweise:** Das Team (Chiara Schamper R1, Max R2, Susan Jaturat R3, Carolin Krema R4) hat am 10.12., 11.12. und 12.12.2026 in gemeinsamen Sitzungen in einem Raum gearbeitet und sich dazwischen per E-Mail und in der Gruppe abgestimmt. „Team“ heißt: alle vier waren beteiligt. Jedes Paket hat eine verantwortliche Person, die es prüft und erklärt. Wo sich nicht mehr feststellen lässt, wer eine Entscheidung im Team getroffen hat, steht „Team“ mit der Paketverantwortung.
 
 ## Gemeinsame Arbeitssitzungen
 
 | Datum | Teilnehmende | Form | Ergebnis (Beleg) |
 |---|---|---|---|
+| 10.12.2026 | Chiara, Max, Susan, Caro | gemeinsame Sitzung nach der Vorlesung | Diskussion: neues Thema oder Fortführung des Analyseprojekts; Mindmap und Brainstorming zu beiden Wegen; Entscheidung für die Fortführung des bisherigen Themas |
+| vor der Abgabe (Datum nicht protokolliert) | Chiara, Max, Susan, Caro | gemeinsame Sitzung | Fehlersuche in der Präsentation |
+| laufend | Chiara, Max, Susan, Caro | Absprachen per E-Mail und in der Gruppe | Abstimmung von Aufgaben, Terminen und Änderungen zwischen den Sitzungen |
 | 11.12.2026 | Chiara, Max, Susan, Caro | gemeinsame Sitzung | Pipeline Schritt 1–15 von den Rohdaten bis zur Wirtschaftlichkeit und den Zielen; Partnerbestätigung; Übergabetest durch Chiara, Susan und Caro; Kernfolien 1–14; Anhang A1–A12; Bericht-Entwurf |
 | 12.12.2026 | Chiara, Max, Susan, Caro | gemeinsame Sitzung | Gegenprüfung zweier externer Prüfberichte und Korrekturen; Kernfolien angepasst; Erklärfolien A13–A25; Bericht als wissenschaftliche Arbeit; Schlussprüfung im frischen Klon |
 
