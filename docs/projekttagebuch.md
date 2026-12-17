@@ -34,11 +34,11 @@
 |---|---|---|---|
 | 11.12.2026 | Max (R2) für das Team | Telefonat mit dem Entscheider beim Praxispartner: Vertrag (nachts 100 % Day-Ahead) und Hygiene-Puffer 1 h bestätigt | Entscheidungen unten |
 | 11.12.2026 | Chiara (R1), Susan (R3), Caro (R4) | Übergabetest ohne Max, nur nach README | `docs/uebergabetest.md` |
-| 11.12.2026 | Susan (R3) → Caro (R4) | AHP und Scoring (Skript 310 D/F) waren bei Susan eingeplant (Stufenprüfung 11.12.2026, 19:55: „AHP/Scoring – Susan, Folie 10“); Caro hat sie übernommen und verantwortet sie mit Wirtschaftlichkeit und Pilot | `docs/stufenpruefung.md`, Folien 10–12 |
+| 11.12.2026 | Susan (R3) → Caro (R4) | AHP und Scoring (Skript 310 D/F) waren bei Susan eingeplant; Caro hat sie übernommen und verantwortet sie mit Wirtschaftlichkeit und Pilot | Meilensteine 11.12.2026, Folien 10–12 |
 | 11.12.2026 | Susan (R3) | Vorschlag „Kernfolien schlank, Anhang wasserdicht“, vom Team übernommen | Entscheidungen unten |
 | 11./12.12.2026 | alle vier | Gegenseitige Prüfung: Jede Person hat die Inhalte der anderen Pakete nachvollzogen und geprüft. Die Schnittstellen lauten in allen Belegmatrizen gleich: Zustände (R2) → Matrix (R3) → Kriterium Ersparnis im AHP (R4) → Empfehlung (R1) | A5–A12 jeweils K9 |
 | 12.12.2026 | Chiara (R1), Max (R2) | Roter Faden über alle 14 Kernaussagen; drei doppelte Kernaussagen umformuliert | Kernfolien 1–14 |
-| 12.12.2026 | alle vier | Zwei externe Prüfberichte gemeinsam gegengeprüft; nur übernommen, was die Repo-Dateien bestätigen | `docs/stufenpruefung.md` |
+| 12.12.2026 | alle vier | Zwei externe Prüfberichte gemeinsam gegengeprüft; nur übernommen, was die Repo-Dateien bestätigen | Meilensteine 12.12.2026, 12:10 |
 
 **Zielkonflikte und wie sie gelöst wurden:**
 
@@ -52,14 +52,14 @@
 | Datum | Wer | Entscheidung / Annahme | Begründung | Beleg |
 |---|---|---|---|---|
 | 11.12.2026 | Max (R2) für das Team | Vertrag: Festpreis nur Produktion 06–22 Uhr, Reinigung nachts zu 100 % Day-Ahead; nicht abgenommene Bandmenge verfällt | Auskunft Praxispartner, keine Vertragsunterlagen einsehbar | Telefonat Max mit dem Entscheider beim Praxispartner, 11.12.2026 vormittags: Vertragsaussage bestätigt |
-| 11.12.2026 | Team | Keine Zahl aus der Analyse-Präsentation übernehmen; alles neu aus `make all` | R3-Werte der alten Folien im alten Repo nicht reproduzierbar (Fehlerliste A2) | Fehlerliste_Analyse-PPT.md |
+| 11.12.2026 | Team | Keine Zahl aus der Analyse-Präsentation übernehmen; alles neu aus `make all` | R3-Werte der alten Folien im alten Repo nicht reproduzierbar | Abgleich der alten Folien mit dem Repository der Analyse (AuE_Flexibilitaetswert_DayAhead) |
 | 11.12.2026 | Susan (R3), vom Team übernommen | Kernfolien schlank (Kernaussage + Grafik + 2–3 Zahlen), alle Stufe-5-Belege je Person im eigenen Anhangsteil mit Belegmatrix K1–K10 | Feedback Susan: Bewerter liest Folien und Anhang; wasserdichte Belege je Person, ohne die Folien zu überladen | Projektanweisung Regel 9c |
 | 11.12.2026 | Team | a1 und a2 gelten beim Erwartungswert als gleichwertig; Matrix in 0,1 T€ | Unterschied 160 €/a, nachweisbar erst ab ca. 1.875 effektiven Wochen (vorhanden 182) | ergebnisse/datenguete.md |
 | 11.12.2026 | Team | 2022 als eigener Zustand „Krise“ (Szenario), nie zum Kalibrieren | Ausreißer als Prozessinformation: Wie verhält sich die Wahl, wenn eine Krise wiederkommt? | ergebnisse/merkmal.md |
 | 11.12.2026 | Team | Wochenplanung bleibt bei 16 Wochen Fenster, kein Nachoptimieren am Test | Test-Bestwert (8 Wochen) wäre Überanpassung; Abstand aller Fenster < 1,2 % der Ersparnis | ergebnisse/methode.md C |
 | 11.12.2026 | Team | Schwellen: Warnung = 5-%-Quantil der gleitenden 8-Wochen-Mittel im Training, Rücknahme < 0 €, Nachsteuern ab 2.000 €/a | Schwellen aus Daten statt gesetzt; rückwirkend 0 Fehlrücknahmen | ergebnisse/steuerung.md |
 | 11.12.2026 | Team | Empfehlung a1 (3 Uhr) statt a2; Einführung über 8-Wochen-Pilot | a2 im Test +483 €/a (nicht gesichert), Planungsaufwand 1,3–4,2 T€/a; Pilot: Erwartungswert fast gleich, schlechtester Fall 1,7 statt −13,1 T€ | ergebnisse/wirtschaftlichkeit.md |
-| 11.12.2026 | Max (R2) für das Team | Hygiene-Puffer: Reinigung endet mindestens 1 h vor Produktionsstart 06 Uhr | Auskunft Praxispartner, an Max am 11.12.2026; damit ist 3 Uhr (Ende 5 Uhr) zulässig, die 2-h-Variante (2 Uhr) entfällt | params.yaml (ziele.mindestpuffer_h), ergebnisse/ziele.md B |
+| 11.12.2026 | Max (R2) für das Team | Hygiene-Puffer: Reinigung endet mindestens 1 h vor Produktionsstart 06 Uhr | Auskunft Praxispartner, an Max am 11.12.2026; damit sind 3 Uhr (Ende 5 Uhr) und als Rückfallebene 2 Uhr (Ende 4 Uhr) zulässig | params.yaml (ziele.mindestpuffer_h), ergebnisse/ziele.md B |
 | 16.12.2026 | Susan (R3) | Kühnels Rückmeldung zum Analyseprojekt umgesetzt: Wochendifferenzen vor dem Test geprüft (K3), Blocklänge begründet (K6), Datenauswahl als Sensitivität (K2) | Bewertung Analyse: K2, K3, K6 jeweils Stufe 4 mit diesen Hinweisen | src/17_sensitivitaet.py, src/18_wochendifferenzen.py, ergebnisse/sensitivitaet.md, ergebnisse/wochendifferenzen.md |
 | 16.12.2026 | Susan (R3) | Blocklänge 4 bleibt | Autokorrelation der Ersparnis signifikant bis Lag 6, Faustregel n^(1/3) = 5,8; mit 8 Wochen breiter, bei jeder Blocklänge klar über 0; Aussage ändert sich nicht | ergebnisse/wochendifferenzen.md |
 | 16.12.2026 | Susan (R3) | Vorzeichen fest/wöchentlich als Trainingseffekt erklärt | Training +741 €/a für fest, Test −483 €/a; die Uhrzeit 3 Uhr wurde im Training gewählt. Abweichung zur Analyse (+35 €/Woche für fest) zusätzlich durch andere Definition der dynamischen Variante | ergebnisse/wochendifferenzen.md, ergebnisse/methode.md C |
