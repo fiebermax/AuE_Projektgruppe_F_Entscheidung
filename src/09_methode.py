@@ -1,6 +1,6 @@
 """Schritt 9 (K4): Wie sicher ist die Ergebnismatrix, und hängt die Wahl an unserer Methode?
 
-Paketverantwortung (Prüfung und Entscheidung): R3 Susan Jaturat (Bootstrap, Regelklasse, ein- gegen zweistufig) und R2 Max Fieber (Zahl der Zustände, Fensterlänge). Erarbeitet in den gemeinsamen Teamsitzungen, siehe docs/projekttagebuch.md.
+Paketverantwortung (Prüfung und Entscheidung): R3 (Bootstrap, Regelklasse, ein- gegen zweistufig) und R2 Max Fieber (Zahl der Zustände, Fensterlänge). Erarbeitet in den gemeinsamen Teamsitzungen, siehe docs/projekttagebuch.md.
 
 A. Unsicherheit: Block-Bootstrap über die Wochen (Blocklänge 4, weil Wochen autokorreliert sind, ρ ≈ 0,5):
    Matrix, Wahrscheinlichkeiten und alle acht Regeln je Stichprobe neu. Ausgabe: Intervalle und Gewinnanteile.

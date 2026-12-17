@@ -1,6 +1,6 @@
 """Schritt 7 (K2): Reicht die Datenmenge, und kippt die Empfehlung, wenn die Daten ungenau sind?
 
-Paketverantwortung (Prüfung und Entscheidung): R2 Max Fieber; Mitwirkung R3 Susan Jaturat (Matrix und Regeln je Störszenario). Erarbeitet in den gemeinsamen Teamsitzungen, siehe docs/projekttagebuch.md.
+Paketverantwortung (Prüfung und Entscheidung): R2 Max Fieber; Mitwirkung R3 (Matrix und Regeln je Störszenario). Erarbeitet in den gemeinsamen Teamsitzungen, siehe docs/projekttagebuch.md.
 
 A. Mindestbedarf: Wie viele Wochen braucht man, um (1) die Ersparnis a1 ggü. a0 auf ±10 % und
    (2) den Unterschied a2 − a1 überhaupt zu erkennen? Wochen sind autokorreliert, darum zählt die

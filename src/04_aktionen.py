@@ -1,6 +1,6 @@
 """Schritt 4: Die vier Aktionen je Nacht und Woche durchrechnen (Strom, Personal, Bereitschaft).
 
-Paketverantwortung (Prüfung und Entscheidung): R2 Max Fieber; Mitwirkung R3 Susan Jaturat (Kosten je Aktion als Eingang der Matrix). Erarbeitet in den gemeinsamen Teamsitzungen, siehe docs/projekttagebuch.md.
+Paketverantwortung (Prüfung und Entscheidung): R2 Max Fieber; Mitwirkung R3 (Kosten je Aktion als Eingang der Matrix). Erarbeitet in den gemeinsamen Teamsitzungen, siehe docs/projekttagebuch.md.
 
 a0 Unterlassen: 22–24 Uhr (Status quo)
 a1 Feste Uhrzeit: der im Training 2023–24 im Mittel günstigste Block, danach unverändert

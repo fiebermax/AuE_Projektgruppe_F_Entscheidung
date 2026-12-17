@@ -1,6 +1,6 @@
 """Schritt 5: Ergebnismatrix e_ij = erwartete Nettoersparnis von Aktion i gegenüber a0 im Zustand j, € pro Jahr.
 
-Paketverantwortung (Prüfung und Entscheidung): R3 Susan Jaturat. Erarbeitet in den gemeinsamen Teamsitzungen, siehe docs/projekttagebuch.md.
+Paketverantwortung (Prüfung und Entscheidung): R3. Erarbeitet in den gemeinsamen Teamsitzungen, siehe docs/projekttagebuch.md.
 
 e_ij = Ø Wochenersparnis (Strom + Personal + Bereitschaft gegenüber a0) aller Wochen im Zustand j × 52.
 Grundlage: alle Wochen ohne Krise (Training + Test). Kontrolle: dieselbe Matrix nur aus Test bzw. nur aus Training.

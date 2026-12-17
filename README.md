@@ -75,7 +75,7 @@ Das Team hat in gemeinsamen Sitzungen am 11.12.2026 und 12.12.2026 zusammengearb
 |---|---|---|---|
 | R1 Projektleitung | Chiara Schamper | Problem Statement, Denkfallen, Empfehlung, roter Faden | `docs/problem_statement.md`, Folien 1–4 und 14 |
 | R2 Daten und IT | Max Fieber | Daten, Aufbereitung, Merkmal und Zustände, Repository, Steuerung | `src/00`–`03`, `07`, `08`, `10`–`12`, `schnittstellen.py`, Folien 5, 6 und 13 |
-| R3 Modell | Susan Jaturat | Ergebnismatrix, Regeln, Wert der Information | `src/05`, `06`, `09` (Bootstrap, Regelklasse), Folien 7–9 |
+| R3 Modell | Susan Jaturat | Ergebnismatrix, Regeln, Wert der Information, Sensitivität, Wochendifferenzen, Tal-Lage | `src/05`, `06`, `09` (Bootstrap, Regelklasse), `16` (A mit R2, B, C), `17`–`19`, Folien 7–9 |
 | R4 Ziele und Wirtschaftlichkeit | Carolin Krema | AHP und Scoring, Wirtschaftlichkeit, Pilot, FMEA | `src/13`, `14`, Folien 10–12 |
 
 ## Daten und Rechtslage
